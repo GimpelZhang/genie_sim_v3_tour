@@ -78,10 +78,12 @@ Stage 3 代表了我们将具身智能推向现实的最重要尝试：用普通
 
 ### 🌟 3DGS 扫描渲染效果
 
-[Room Background / Dynamic Cup 3DGS Model Visual Show (Video)](images/stage3_3dgs_viewer.gif)
+![Room Background / Dynamic Cup 3DGS Model Visual Show](images/stage3_3dgs_viewer.gif)
 
 
 ---
+### 🌟 3DGS Scene运行效果
+
 ![实采场景转化出的仿真场景闭环测试异常现象](images/stage3_real2sim_scene.gif)
 
 ![实采场景转化出的仿真场景闭环测试异常现象](images/stage3_real2sim_test.gif)
