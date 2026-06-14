@@ -1,0 +1,15 @@
+strict digraph "" {
+	graph [rankdir=LR];
+	root_scene_764a6170 -> place_table_cf5027e5;
+	root_scene_764a6170 -> place_bag_037d975e;
+	root_scene_764a6170 -> place_target_f2ab0a9d;
+	root_scene_764a6170 -> place_distractor_4e0f3c3f;
+	benchmark_table_c4153da8	[tags="['table']"];
+	place_table_cf5027e5 -> benchmark_table_c4153da8;
+	benchmark_handbag_e379fde7	[tags="['bag', 'container']"];
+	place_bag_037d975e -> benchmark_handbag_e379fde7;
+	benchmark_orange_1d703acb	[tags="['target', 'orange']"];
+	place_target_f2ab0a9d -> benchmark_orange_1d703acb;
+	benchmark_beverage_bottle_9b62552d	[tags="['distractor', 'beverage_bottle']"];
+	place_distractor_4e0f3c3f -> benchmark_beverage_bottle_9b62552d;
+}

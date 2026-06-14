@@ -1,0 +1,8 @@
+{
+  "instructions": [
+    {
+      "instruction": "right arm picks up the cup from the table"
+    }
+  ],
+  "task_id": "pick_real2sim_object_0"
+}

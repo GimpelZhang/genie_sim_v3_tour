@@ -1,0 +1,286 @@
+{
+  "scene_id": "place_distractor",
+  "seed": 2480626536,
+  "layout": {
+    "benchmark_table_c4153da8": {
+      "usd": "benchmark_table_002",
+      "xyz": [
+        0.0,
+        0.0,
+        0.635
+      ],
+      "xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "tags": [
+        "root_scene_764a6170",
+        "place_table_cf5027e5",
+        "benchmark_table_c4153da8"
+      ],
+      "keywords": [
+        "table"
+      ],
+      "description": {
+        "semantic_name": [
+          "table"
+        ],
+        "object_category": [
+          "furniture",
+          "table"
+        ],
+        "color": "light brown",
+        "shape": "rectangle",
+        "materials": [
+          "wood",
+          "metal"
+        ],
+        "dimensions": [
+          0.6,
+          0.74,
+          1.0
+        ],
+        "unit": "m",
+        "descriptive_terms": [
+          "rectangular",
+          "stable",
+          "modern",
+          "functional",
+          "simple"
+        ],
+        "full_description": [
+          "A rectangular table with a light wood-grain top and four slender white legs."
+        ]
+      }
+    },
+    "benchmark_handbag_e379fde7": {
+      "usd": "benchmark_handbag_003",
+      "xyz": [
+        0.12,
+        0.18,
+        1.03
+      ],
+      "xyzw": [
+        0.0,
+        0.0,
+        0.149438,
+        0.988771
+      ],
+      "tags": [
+        "root_scene_764a6170",
+        "place_bag_037d975e",
+        "benchmark_handbag_e379fde7"
+      ],
+      "keywords": [
+        "bag",
+        "container"
+      ],
+      "description": {
+        "semantic_name": [
+          "handbag"
+        ],
+        "full_description": [
+          "A dark green, rectangular paper handbag with two looped handles and embossed 'HAPPY' text with star and swirl patterns on its front surface."
+        ]
+      }
+    },
+    "benchmark_orange_1d703acb": {
+      "usd": "benchmark_orange_004",
+      "xyz": [
+        -0.1,
+        -0.2,
+        0.898
+      ],
+      "xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "tags": [
+        "root_scene_764a6170",
+        "place_target_f2ab0a9d",
+        "benchmark_orange_1d703acb"
+      ],
+      "keywords": [
+        "target",
+        "orange"
+      ],
+      "description": {
+        "semantic_name": [
+          "orange"
+        ],
+        "object_category": [
+          "food",
+          "fruit"
+        ],
+        "color": "orange",
+        "shape": "spherical",
+        "materials": [
+          "organic",
+          "fruit flesh",
+          "peel"
+        ],
+        "dimensions": [
+          0.0740404799580574,
+          0.07486499100923538,
+          0.07437027990818024
+        ],
+        "unit": "m",
+        "descriptive_terms": [
+          "round",
+          "smooth",
+          "vibrant",
+          "juicy",
+          "fresh"
+        ],
+        "full_description": [
+          "A round, orange-colored fruit with a textured peel and small dimples visible on its surface."
+        ]
+      }
+    },
+    "benchmark_beverage_bottle_9b62552d": {
+      "usd": "benchmark_beverage_bottle_004",
+      "xyz": [
+        0.05,
+        -0.05,
+        0.945
+      ],
+      "xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "tags": [
+        "root_scene_764a6170",
+        "place_distractor_4e0f3c3f",
+        "benchmark_beverage_bottle_9b62552d"
+      ],
+      "keywords": [
+        "distractor",
+        "beverage_bottle"
+      ],
+      "description": {
+        "semantic_name": [
+          "beverage_bottle"
+        ],
+        "object_category": [
+          "container",
+          "beverage"
+        ],
+        "color": "red",
+        "shape": "cylindrical",
+        "materials": [
+          "plastic",
+          "liquid"
+        ],
+        "dimensions": [
+          0.06153380125761032,
+          0.14993929862976074,
+          0.06153379566967487
+        ],
+        "unit": "m",
+        "descriptive_terms": [
+          "cylindrical",
+          "red",
+          "liquid",
+          "bottled",
+          "packaged"
+        ],
+        "full_description": [
+          "A plastic bottle with a red label and black cap, containing dark liquid, featuring Chinese text and a Suntory logo."
+        ]
+      }
+    }
+  },
+  "relations": {
+    "graph": {
+      "directed": true,
+      "multigraph": false,
+      "graph": {
+        "rankdir": "LR"
+      },
+      "nodes": [
+        {
+          "id": "root_scene_764a6170"
+        },
+        {
+          "id": "place_table_cf5027e5"
+        },
+        {
+          "tags": [
+            "table"
+          ],
+          "id": "benchmark_table_c4153da8"
+        },
+        {
+          "id": "place_bag_037d975e"
+        },
+        {
+          "tags": [
+            "bag",
+            "container"
+          ],
+          "id": "benchmark_handbag_e379fde7"
+        },
+        {
+          "id": "place_target_f2ab0a9d"
+        },
+        {
+          "tags": [
+            "target",
+            "orange"
+          ],
+          "id": "benchmark_orange_1d703acb"
+        },
+        {
+          "id": "place_distractor_4e0f3c3f"
+        },
+        {
+          "tags": [
+            "distractor",
+            "beverage_bottle"
+          ],
+          "id": "benchmark_beverage_bottle_9b62552d"
+        }
+      ],
+      "edges": [
+        {
+          "source": "root_scene_764a6170",
+          "target": "place_table_cf5027e5"
+        },
+        {
+          "source": "root_scene_764a6170",
+          "target": "place_bag_037d975e"
+        },
+        {
+          "source": "root_scene_764a6170",
+          "target": "place_target_f2ab0a9d"
+        },
+        {
+          "source": "root_scene_764a6170",
+          "target": "place_distractor_4e0f3c3f"
+        },
+        {
+          "source": "place_table_cf5027e5",
+          "target": "benchmark_table_c4153da8"
+        },
+        {
+          "source": "place_bag_037d975e",
+          "target": "benchmark_handbag_e379fde7"
+        },
+        {
+          "source": "place_target_f2ab0a9d",
+          "target": "benchmark_orange_1d703acb"
+        },
+        {
+          "source": "place_distractor_4e0f3c3f",
+          "target": "benchmark_beverage_bottle_9b62552d"
+        }
+      ]
+    }
+  }
+}

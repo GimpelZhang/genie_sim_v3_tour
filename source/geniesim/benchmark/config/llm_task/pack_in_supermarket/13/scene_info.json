@@ -1,0 +1,285 @@
+{
+  "scene_id": "place_distractor",
+  "seed": 2823041651,
+  "layout": {
+    "benchmark_table_4672135c": {
+      "usd": "benchmark_table_001",
+      "xyz": [
+        0.0,
+        0.0,
+        0.635
+      ],
+      "xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "tags": [
+        "root_scene_80313210",
+        "place_table_080b3225",
+        "benchmark_table_4672135c"
+      ],
+      "keywords": [
+        "table"
+      ],
+      "description": {
+        "semantic_name": [
+          "benchmark_table_001"
+        ],
+        "object_category": [
+          "furniture",
+          "table"
+        ],
+        "color": "white",
+        "shape": "rectangular",
+        "materials": [
+          "plastic",
+          "metal"
+        ],
+        "dimensions": [
+          0.6,
+          0.74,
+          1.0
+        ],
+        "unit": "m",
+        "descriptive_terms": [
+          "simple",
+          "rectangular",
+          "stable",
+          "modern",
+          "functional"
+        ],
+        "full_description": [
+          "A white rectangular table with four slender, slightly angled legs viewed from multiple angles."
+        ]
+      }
+    },
+    "benchmark_handbag_d06d0a4a": {
+      "usd": "benchmark_handbag_002",
+      "xyz": [
+        0.2,
+        -0.1,
+        0.997
+      ],
+      "xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "tags": [
+        "root_scene_80313210",
+        "place_bag_82b93acb",
+        "benchmark_handbag_d06d0a4a"
+      ],
+      "keywords": [
+        "bag",
+        "container"
+      ],
+      "description": {
+        "semantic_name": [
+          "handbag"
+        ],
+        "full_description": [
+          "A tan-colored, structured paper handbag with two looped handles, a floral logo, and the word 'Splendid' printed on the front."
+        ]
+      }
+    },
+    "benchmark_lemon_f76699bf": {
+      "usd": "benchmark_lemon_028",
+      "xyz": [
+        -0.2,
+        0.1,
+        0.896
+      ],
+      "xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "tags": [
+        "root_scene_80313210",
+        "place_target_05110057",
+        "benchmark_lemon_f76699bf"
+      ],
+      "keywords": [
+        "target",
+        "lemon"
+      ],
+      "description": {
+        "semantic_name": [
+          "lemon"
+        ],
+        "object_category": [
+          "fruit",
+          "citrus"
+        ],
+        "color": "yellow",
+        "shape": "spherical",
+        "materials": [
+          "organic",
+          "citrus_peel"
+        ],
+        "dimensions": [
+          0.054842811584472656,
+          0.07362324523925781,
+          0.05543220520019532
+        ],
+        "unit": "m",
+        "descriptive_terms": [
+          "round",
+          "yellow",
+          "organic",
+          "citrus",
+          "textured"
+        ],
+        "full_description": [
+          "A bright yellow, oval-shaped fruit with a textured, bumpy rind and a small green stem nub."
+        ]
+      }
+    },
+    "benchmark_apple_6c4f140e": {
+      "usd": "benchmark_apple_002",
+      "xyz": [
+        0.05,
+        -0.2,
+        0.907
+      ],
+      "xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "tags": [
+        "root_scene_80313210",
+        "place_distractor_03fe1856",
+        "benchmark_apple_6c4f140e"
+      ],
+      "keywords": [
+        "distractor",
+        "apple"
+      ],
+      "description": {
+        "semantic_name": [
+          "apple"
+        ],
+        "object_category": [
+          "food",
+          "fruit"
+        ],
+        "color": "red",
+        "shape": "round",
+        "materials": [
+          "fruit flesh",
+          "skin"
+        ],
+        "dimensions": [
+          0.093,
+          0.0945,
+          0.0917
+        ],
+        "unit": "m",
+        "descriptive_terms": [
+          "round",
+          "red",
+          "ripe",
+          "smooth",
+          "natural"
+        ],
+        "full_description": [
+          "A red and yellow apple with a glossy surface and a short brown stem."
+        ]
+      }
+    }
+  },
+  "relations": {
+    "graph": {
+      "directed": true,
+      "multigraph": false,
+      "graph": {
+        "rankdir": "LR"
+      },
+      "nodes": [
+        {
+          "id": "root_scene_80313210"
+        },
+        {
+          "id": "place_table_080b3225"
+        },
+        {
+          "tags": [
+            "table"
+          ],
+          "id": "benchmark_table_4672135c"
+        },
+        {
+          "id": "place_bag_82b93acb"
+        },
+        {
+          "tags": [
+            "bag",
+            "container"
+          ],
+          "id": "benchmark_handbag_d06d0a4a"
+        },
+        {
+          "id": "place_target_05110057"
+        },
+        {
+          "tags": [
+            "target",
+            "lemon"
+          ],
+          "id": "benchmark_lemon_f76699bf"
+        },
+        {
+          "id": "place_distractor_03fe1856"
+        },
+        {
+          "tags": [
+            "distractor",
+            "apple"
+          ],
+          "id": "benchmark_apple_6c4f140e"
+        }
+      ],
+      "edges": [
+        {
+          "source": "root_scene_80313210",
+          "target": "place_table_080b3225"
+        },
+        {
+          "source": "root_scene_80313210",
+          "target": "place_bag_82b93acb"
+        },
+        {
+          "source": "root_scene_80313210",
+          "target": "place_target_05110057"
+        },
+        {
+          "source": "root_scene_80313210",
+          "target": "place_distractor_03fe1856"
+        },
+        {
+          "source": "place_table_080b3225",
+          "target": "benchmark_table_4672135c"
+        },
+        {
+          "source": "place_bag_82b93acb",
+          "target": "benchmark_handbag_d06d0a4a"
+        },
+        {
+          "source": "place_target_05110057",
+          "target": "benchmark_lemon_f76699bf"
+        },
+        {
+          "source": "place_distractor_03fe1856",
+          "target": "benchmark_apple_6c4f140e"
+        }
+      ]
+    }
+  }
+}

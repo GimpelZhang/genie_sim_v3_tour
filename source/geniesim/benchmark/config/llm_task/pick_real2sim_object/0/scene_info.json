@@ -1,0 +1,69 @@
+{
+  "layout": {
+    "benchmark_cup_000_real2sim": {
+      "description": {
+        "color": "white",
+        "descriptive_terms": ["cylindrical", "small", "graspable"],
+        "dimensions": [0.08, 0.08, 0.10],
+        "full_description": ["A cylindrical cup reconstructed from real-world capture."],
+        "materials": ["ceramic"],
+        "object_category": ["container", "drinkware"],
+        "semantic_name": ["cup"],
+        "shape": "cylinder",
+        "unit": "m"
+      },
+      "keywords": ["cup", "real2sim", "on_table", "graspable"],
+      "tags": ["root_scene_real2sim", "real2sim_objects_on_table", "benchmark_cup_000_real2sim"],
+      "usd": "benchmark_cup_000",
+      "xyz": [0.0, 0.1, 0.71],
+      "xyzw": [0.0, 0.0, 0.0, 1.0]
+    },
+    "benchmark_bag_000_real2sim": {
+      "description": {
+        "color": "brown",
+        "descriptive_terms": ["soft", "flat", "graspable"],
+        "dimensions": [0.15, 0.06, 0.10],
+        "full_description": ["A small soft bag reconstructed from real-world capture."],
+        "materials": ["fabric"],
+        "object_category": ["container", "bag"],
+        "semantic_name": ["bag"],
+        "shape": "rectangular",
+        "unit": "m"
+      },
+      "keywords": ["bag", "real2sim", "on_table", "graspable"],
+      "tags": ["root_scene_real2sim", "real2sim_objects_on_table", "benchmark_bag_000_real2sim"],
+      "usd": "benchmark_bag_000",
+      "xyz": [0.1, -0.1, 0.71],
+      "xyzw": [0.0, 0.0, 0.0, 1.0]
+    },
+    "benchmark_can_000_real2sim": {
+      "description": {
+        "color": "metallic",
+        "descriptive_terms": ["cylindrical", "rigid", "graspable"],
+        "dimensions": [0.065, 0.065, 0.12],
+        "full_description": ["A cylindrical can reconstructed from real-world capture."],
+        "materials": ["metal"],
+        "object_category": ["container", "can"],
+        "semantic_name": ["can"],
+        "shape": "cylinder",
+        "unit": "m"
+      },
+      "keywords": ["can", "real2sim", "on_table", "graspable"],
+      "tags": ["root_scene_real2sim", "real2sim_objects_on_table", "benchmark_can_000_real2sim"],
+      "usd": "benchmark_can_000",
+      "xyz": [-0.1, 0.0, 0.71],
+      "xyzw": [0.0, 0.0, 0.0, 1.0]
+    },
+    "room_background_real2sim": {
+      "description": {
+        "full_description": ["3DGS reconstructed room background, visual only."],
+        "unit": "m"
+      },
+      "keywords": ["room", "real2sim", "background", "visual_only"],
+      "tags": ["root_scene_real2sim", "room_background_real2sim"],
+      "usd": "room_background",
+      "xyz": [0.0, 0.0, 0.0],
+      "xyzw": [0.0, 0.0, 0.0, 1.0]
+    }
+  }
+}

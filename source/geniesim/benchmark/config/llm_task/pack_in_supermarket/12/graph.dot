@@ -1,0 +1,18 @@
+strict digraph "" {
+	graph [rankdir=LR];
+	root_scene_e0ff13e9 -> place_table_8853f8bb;
+	root_scene_e0ff13e9 -> place_bag_28c0f083;
+	root_scene_e0ff13e9 -> place_target_9fdebe76;
+	root_scene_e0ff13e9 -> place_distractor1_547de911;
+	root_scene_e0ff13e9 -> place_distractor2_7f42793d;
+	benchmark_table_0a8b73e6	[tags="['table']"];
+	place_table_8853f8bb -> benchmark_table_0a8b73e6;
+	benchmark_handbag_1f14fb84	[tags="['bag', 'container']"];
+	place_bag_28c0f083 -> benchmark_handbag_1f14fb84;
+	benchmark_beverage_bottle_07174b1f	[tags="['target', 'Coca-Cola can']"];
+	place_target_9fdebe76 -> benchmark_beverage_bottle_07174b1f;
+	benchmark_apple_d0695a63	[tags="['distractor', 'apple']"];
+	place_distractor1_547de911 -> benchmark_apple_d0695a63;
+	benchmark_green_apple_05a5fb69	[tags="['distractor', 'green_apple']"];
+	place_distractor2_7f42793d -> benchmark_green_apple_05a5fb69;
+}

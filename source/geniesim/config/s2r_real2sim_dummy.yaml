@@ -1,0 +1,13 @@
+app:
+  enable_rate_limit: true
+  enable_ros: true
+  headless: true
+benchmark:
+  task_name: pick_real2sim_object
+  sub_task_name: pick_real2sim_object
+  seed: 1
+  model_arc: ""
+  env_class: DummyEnv
+  policy_class: DemoPolicy
+  num_episode: 1
+  record: true

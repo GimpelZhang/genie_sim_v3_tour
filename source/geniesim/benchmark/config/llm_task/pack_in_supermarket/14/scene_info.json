@@ -1,0 +1,284 @@
+{
+  "scene_id": "place_distractor",
+  "seed": 3039830126,
+  "layout": {
+    "benchmark_table_231aeddb": {
+      "usd": "benchmark_table_001",
+      "xyz": [
+        0.0,
+        0.0,
+        0.635
+      ],
+      "xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "tags": [
+        "root_scene_368f4673",
+        "place_table_c0a5adf7",
+        "benchmark_table_231aeddb"
+      ],
+      "keywords": [
+        "table"
+      ],
+      "description": {
+        "semantic_name": [
+          "benchmark_table_001"
+        ],
+        "object_category": [
+          "furniture",
+          "table"
+        ],
+        "color": "white",
+        "shape": "rectangular",
+        "materials": [
+          "plastic",
+          "metal"
+        ],
+        "dimensions": [
+          0.6,
+          0.74,
+          1.0
+        ],
+        "unit": "m",
+        "descriptive_terms": [
+          "simple",
+          "rectangular",
+          "stable",
+          "modern",
+          "functional"
+        ],
+        "full_description": [
+          "A white rectangular table with four slender, slightly angled legs viewed from multiple angles."
+        ]
+      }
+    },
+    "benchmark_handbag_12d55b6e": {
+      "usd": "benchmark_handbag_002",
+      "xyz": [
+        0.2,
+        -0.1,
+        0.997
+      ],
+      "xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "tags": [
+        "root_scene_368f4673",
+        "place_bag_ea68b1e8",
+        "benchmark_handbag_12d55b6e"
+      ],
+      "keywords": [
+        "bag",
+        "container"
+      ],
+      "description": {
+        "semantic_name": [
+          "handbag"
+        ],
+        "full_description": [
+          "A tan-colored, structured paper handbag with two looped handles, a floral logo, and the word 'Splendid' printed on the front."
+        ]
+      }
+    },
+    "benchmark_cup_2a937e70": {
+      "usd": "benchmark_cup_105",
+      "xyz": [
+        -0.1,
+        0.2,
+        0.899
+      ],
+      "xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "tags": [
+        "root_scene_368f4673",
+        "place_target_07cb030c",
+        "benchmark_cup_2a937e70"
+      ],
+      "keywords": [
+        "target",
+        "cup"
+      ],
+      "description": {
+        "semantic_name": [
+          "cup"
+        ],
+        "object_category": [
+          "kitchenware",
+          "drinking vessel"
+        ],
+        "color": "white",
+        "shape": "cylindrical",
+        "materials": [
+          "plastic"
+        ],
+        "dimensions": [
+          0.0634383037686348,
+          0.07829996943473816,
+          0.06343957036733627
+        ],
+        "unit": "m",
+        "descriptive_terms": [
+          "cylindrical",
+          "white",
+          "simple",
+          "printed",
+          "small"
+        ],
+        "full_description": [
+          "A white paper cup with a black line-drawn pattern and yellow accents depicting household items."
+        ]
+      }
+    },
+    "benchmark_bowl_0bb09955": {
+      "usd": "benchmark_bowl_001",
+      "xyz": [
+        -0.2,
+        -0.15,
+        0.898
+      ],
+      "xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "tags": [
+        "root_scene_368f4673",
+        "place_distractor_759edbf8",
+        "benchmark_bowl_0bb09955"
+      ],
+      "keywords": [
+        "distractor",
+        "bowl"
+      ],
+      "description": {
+        "semantic_name": [
+          "bowl"
+        ],
+        "object_category": [
+          "kitchenware",
+          "bowl"
+        ],
+        "color": "blue",
+        "shape": "round",
+        "materials": [
+          "ceramic",
+          "plastic"
+        ],
+        "dimensions": [
+          0.14640890806913376,
+          0.07478028163313866,
+          0.14640890806913376
+        ],
+        "unit": "m",
+        "descriptive_terms": [
+          "round",
+          "smooth",
+          "shallow",
+          "simple",
+          "ceramic"
+        ],
+        "full_description": [
+          "A small, glossy light blue bowl with a smooth interior and a subtly fluted exterior."
+        ]
+      }
+    }
+  },
+  "relations": {
+    "graph": {
+      "directed": true,
+      "multigraph": false,
+      "graph": {
+        "rankdir": "LR"
+      },
+      "nodes": [
+        {
+          "id": "root_scene_368f4673"
+        },
+        {
+          "id": "place_table_c0a5adf7"
+        },
+        {
+          "tags": [
+            "table"
+          ],
+          "id": "benchmark_table_231aeddb"
+        },
+        {
+          "id": "place_bag_ea68b1e8"
+        },
+        {
+          "tags": [
+            "bag",
+            "container"
+          ],
+          "id": "benchmark_handbag_12d55b6e"
+        },
+        {
+          "id": "place_target_07cb030c"
+        },
+        {
+          "tags": [
+            "target",
+            "cup"
+          ],
+          "id": "benchmark_cup_2a937e70"
+        },
+        {
+          "id": "place_distractor_759edbf8"
+        },
+        {
+          "tags": [
+            "distractor",
+            "bowl"
+          ],
+          "id": "benchmark_bowl_0bb09955"
+        }
+      ],
+      "edges": [
+        {
+          "source": "root_scene_368f4673",
+          "target": "place_table_c0a5adf7"
+        },
+        {
+          "source": "root_scene_368f4673",
+          "target": "place_bag_ea68b1e8"
+        },
+        {
+          "source": "root_scene_368f4673",
+          "target": "place_target_07cb030c"
+        },
+        {
+          "source": "root_scene_368f4673",
+          "target": "place_distractor_759edbf8"
+        },
+        {
+          "source": "place_table_c0a5adf7",
+          "target": "benchmark_table_231aeddb"
+        },
+        {
+          "source": "place_bag_ea68b1e8",
+          "target": "benchmark_handbag_12d55b6e"
+        },
+        {
+          "source": "place_target_07cb030c",
+          "target": "benchmark_cup_2a937e70"
+        },
+        {
+          "source": "place_distractor_759edbf8",
+          "target": "benchmark_bowl_0bb09955"
+        }
+      ]
+    }
+  }
+}

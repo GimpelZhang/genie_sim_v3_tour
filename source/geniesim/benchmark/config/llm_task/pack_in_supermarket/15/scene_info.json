@@ -1,0 +1,263 @@
+{
+  "scene_id": "place_distractor",
+  "seed": 1570951471,
+  "layout": {
+    "benchmark_table_d84d5026": {
+      "usd": "benchmark_table_001",
+      "xyz": [
+        0.0,
+        0.0,
+        0.635
+      ],
+      "xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "tags": [
+        "root_scene_e3c84cff",
+        "place_table_d3306e9c",
+        "benchmark_table_d84d5026"
+      ],
+      "keywords": [
+        "table"
+      ],
+      "description": {
+        "semantic_name": [
+          "benchmark_table_001"
+        ],
+        "object_category": [
+          "furniture",
+          "table"
+        ],
+        "color": "white",
+        "shape": "rectangular",
+        "materials": [
+          "plastic",
+          "metal"
+        ],
+        "dimensions": [
+          0.6,
+          0.74,
+          1.0
+        ],
+        "unit": "m",
+        "descriptive_terms": [
+          "simple",
+          "rectangular",
+          "stable",
+          "modern",
+          "functional"
+        ],
+        "full_description": [
+          "A white rectangular table with four slender, slightly angled legs viewed from multiple angles."
+        ]
+      }
+    },
+    "benchmark_handbag_861b52a4": {
+      "usd": "benchmark_handbag_002",
+      "xyz": [
+        0.2,
+        -0.1,
+        0.997
+      ],
+      "xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "tags": [
+        "root_scene_e3c84cff",
+        "place_bag_174d5549",
+        "benchmark_handbag_861b52a4"
+      ],
+      "keywords": [
+        "bag",
+        "container"
+      ],
+      "description": {
+        "semantic_name": [
+          "handbag"
+        ],
+        "full_description": [
+          "A tan-colored, structured paper handbag with two looped handles, a floral logo, and the word 'Splendid' printed on the front."
+        ]
+      }
+    },
+    "benchmark_bread_3c76ccd1": {
+      "usd": "benchmark_bread_001",
+      "xyz": [
+        -0.2,
+        0.1,
+        0.932
+      ],
+      "xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "tags": [
+        "root_scene_e3c84cff",
+        "place_target_6e0e05d7",
+        "benchmark_bread_3c76ccd1"
+      ],
+      "keywords": [
+        "target",
+        "bread"
+      ],
+      "description": {
+        "semantic_name": [
+          "bread"
+        ],
+        "full_description": [
+          "A slice of bread with a golden-brown crust, pale yellow porous crumb, and irregular rectangular shape viewed from multiple angles."
+        ]
+      }
+    },
+    "benchmark_orange_9d8b7f89": {
+      "usd": "benchmark_orange_004",
+      "xyz": [
+        0.05,
+        -0.2,
+        0.898
+      ],
+      "xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "tags": [
+        "root_scene_e3c84cff",
+        "place_distractor_c30583c1",
+        "benchmark_orange_9d8b7f89"
+      ],
+      "keywords": [
+        "distractor",
+        "orange"
+      ],
+      "description": {
+        "semantic_name": [
+          "orange"
+        ],
+        "object_category": [
+          "food",
+          "fruit"
+        ],
+        "color": "orange",
+        "shape": "spherical",
+        "materials": [
+          "organic",
+          "fruit flesh",
+          "peel"
+        ],
+        "dimensions": [
+          0.0740404799580574,
+          0.07486499100923538,
+          0.07437027990818024
+        ],
+        "unit": "m",
+        "descriptive_terms": [
+          "round",
+          "smooth",
+          "vibrant",
+          "juicy",
+          "fresh"
+        ],
+        "full_description": [
+          "A round, orange-colored fruit with a textured peel and small dimples visible on its surface."
+        ]
+      }
+    }
+  },
+  "relations": {
+    "graph": {
+      "directed": true,
+      "multigraph": false,
+      "graph": {
+        "rankdir": "LR"
+      },
+      "nodes": [
+        {
+          "id": "root_scene_e3c84cff"
+        },
+        {
+          "id": "place_table_d3306e9c"
+        },
+        {
+          "tags": [
+            "table"
+          ],
+          "id": "benchmark_table_d84d5026"
+        },
+        {
+          "id": "place_bag_174d5549"
+        },
+        {
+          "tags": [
+            "bag",
+            "container"
+          ],
+          "id": "benchmark_handbag_861b52a4"
+        },
+        {
+          "id": "place_target_6e0e05d7"
+        },
+        {
+          "tags": [
+            "target",
+            "bread"
+          ],
+          "id": "benchmark_bread_3c76ccd1"
+        },
+        {
+          "id": "place_distractor_c30583c1"
+        },
+        {
+          "tags": [
+            "distractor",
+            "orange"
+          ],
+          "id": "benchmark_orange_9d8b7f89"
+        }
+      ],
+      "edges": [
+        {
+          "source": "root_scene_e3c84cff",
+          "target": "place_table_d3306e9c"
+        },
+        {
+          "source": "root_scene_e3c84cff",
+          "target": "place_bag_174d5549"
+        },
+        {
+          "source": "root_scene_e3c84cff",
+          "target": "place_target_6e0e05d7"
+        },
+        {
+          "source": "root_scene_e3c84cff",
+          "target": "place_distractor_c30583c1"
+        },
+        {
+          "source": "place_table_d3306e9c",
+          "target": "benchmark_table_d84d5026"
+        },
+        {
+          "source": "place_bag_174d5549",
+          "target": "benchmark_handbag_861b52a4"
+        },
+        {
+          "source": "place_target_6e0e05d7",
+          "target": "benchmark_bread_3c76ccd1"
+        },
+        {
+          "source": "place_distractor_c30583c1",
+          "target": "benchmark_orange_9d8b7f89"
+        }
+      ]
+    }
+  }
+}

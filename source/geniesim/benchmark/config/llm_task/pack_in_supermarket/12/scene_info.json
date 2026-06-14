@@ -1,0 +1,380 @@
+{
+  "scene_id": "place_distractor2",
+  "seed": 1177908347,
+  "layout": {
+    "benchmark_table_0a8b73e6": {
+      "usd": "benchmark_table_006",
+      "xyz": [
+        0.0,
+        0.0,
+        0.696
+      ],
+      "xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "tags": [
+        "root_scene_e0ff13e9",
+        "place_table_8853f8bb",
+        "benchmark_table_0a8b73e6"
+      ],
+      "keywords": [
+        "table"
+      ],
+      "description": {
+        "semantic_name": [
+          "table"
+        ],
+        "object_category": [
+          "furniture",
+          "table"
+        ],
+        "color": "white",
+        "shape": "rectangular",
+        "materials": [
+          "metal",
+          "plastic"
+        ],
+        "dimensions": [
+          0.6543999910354614,
+          0.8610000014305115,
+          1.3969999551773071
+        ],
+        "unit": "m",
+        "descriptive_terms": [
+          "modern",
+          "functional",
+          "stable",
+          "simple",
+          "rectangular"
+        ],
+        "full_description": [
+          "A modern table with a white rectangular top and black metal legs."
+        ]
+      }
+    },
+    "benchmark_handbag_1f14fb84": {
+      "usd": "benchmark_handbag_000",
+      "xyz": [
+        -0.18,
+        0.2,
+        1.03
+      ],
+      "xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "tags": [
+        "root_scene_e0ff13e9",
+        "place_bag_28c0f083",
+        "benchmark_handbag_1f14fb84"
+      ],
+      "keywords": [
+        "bag",
+        "container"
+      ],
+      "description": {
+        "semantic_name": [
+          "handbag"
+        ],
+        "object_category": [
+          "container",
+          "handbag"
+        ],
+        "color": "gray",
+        "shape": "box-shaped",
+        "materials": [
+          "fabric",
+          "synthetic"
+        ],
+        "dimensions": [
+          0.3383718729019165,
+          0.21998544037342072,
+          0.25050225853919983
+        ],
+        "unit": "m",
+        "descriptive_terms": [
+          "box-shaped",
+          "portable",
+          "gray",
+          "synthetic",
+          "durable"
+        ],
+        "full_description": [
+          "A light gray, textured fabric handbag with a rectangular body and two curved handles."
+        ]
+      }
+    },
+    "benchmark_beverage_bottle_07174b1f": {
+      "usd": "benchmark_beverage_bottle_001",
+      "xyz": [
+        0.2,
+        -0.18,
+        0.938
+      ],
+      "xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "tags": [
+        "root_scene_e0ff13e9",
+        "place_target_9fdebe76",
+        "benchmark_beverage_bottle_07174b1f"
+      ],
+      "keywords": [
+        "target",
+        "Coca-Cola can"
+      ],
+      "description": {
+        "semantic_name": [
+          "Coca-Cola can"
+        ],
+        "object_category": [
+          "container",
+          "beverage can"
+        ],
+        "color": "red",
+        "shape": "cylindrical",
+        "materials": [
+          "metal",
+          "plastic"
+        ],
+        "dimensions": [
+          0.06459999829530716,
+          0.11520000547170639,
+          0.06460000947117805
+        ],
+        "unit": "m",
+        "descriptive_terms": [
+          "cylindrical",
+          "red",
+          "metallic",
+          "beverage",
+          "portable"
+        ],
+        "full_description": [
+          "A red aluminum beverage can with white 'Coca-Cola' script logo and Chinese characters on its surface."
+        ]
+      }
+    },
+    "benchmark_apple_d0695a63": {
+      "usd": "benchmark_apple_001",
+      "xyz": [
+        0.05,
+        0.1,
+        0.911
+      ],
+      "xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "tags": [
+        "root_scene_e0ff13e9",
+        "place_distractor1_547de911",
+        "benchmark_apple_d0695a63"
+      ],
+      "keywords": [
+        "distractor",
+        "apple"
+      ],
+      "description": {
+        "semantic_name": [
+          "apple"
+        ],
+        "object_category": [
+          "food",
+          "fruit"
+        ],
+        "color": "red",
+        "shape": "round",
+        "materials": [
+          "fruit flesh",
+          "skin"
+        ],
+        "dimensions": [
+          0.09059999883174896,
+          0.10100000351667404,
+          0.08980000019073486
+        ],
+        "unit": "m",
+        "descriptive_terms": [
+          "round",
+          "red",
+          "ripe",
+          "smooth",
+          "fresh"
+        ],
+        "full_description": [
+          "A round red and yellow apple with a short stem and speckled skin."
+        ]
+      }
+    },
+    "benchmark_green_apple_05a5fb69": {
+      "usd": "benchmark_green_apple_001",
+      "xyz": [
+        -0.05,
+        -0.1,
+        0.895
+      ],
+      "xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "tags": [
+        "root_scene_e0ff13e9",
+        "place_distractor2_7f42793d",
+        "benchmark_green_apple_05a5fb69"
+      ],
+      "keywords": [
+        "distractor",
+        "green_apple"
+      ],
+      "description": {
+        "semantic_name": [
+          "green_apple"
+        ],
+        "object_category": [
+          "fruit",
+          "pome"
+        ],
+        "color": "green",
+        "shape": "spherical",
+        "materials": [
+          "fruit flesh",
+          "skin"
+        ],
+        "dimensions": [
+          0.0708455890417099,
+          0.0702173262834549,
+          0.07104996591806412
+        ],
+        "unit": "m",
+        "descriptive_terms": [
+          "round",
+          "green",
+          "fresh",
+          "ripe",
+          "small"
+        ],
+        "full_description": [
+          "A shiny, light green apple with a short brown stem and smooth, rounded shape."
+        ]
+      }
+    }
+  },
+  "relations": {
+    "graph": {
+      "directed": true,
+      "multigraph": false,
+      "graph": {
+        "rankdir": "LR"
+      },
+      "nodes": [
+        {
+          "id": "root_scene_e0ff13e9"
+        },
+        {
+          "id": "place_table_8853f8bb"
+        },
+        {
+          "tags": [
+            "table"
+          ],
+          "id": "benchmark_table_0a8b73e6"
+        },
+        {
+          "id": "place_bag_28c0f083"
+        },
+        {
+          "tags": [
+            "bag",
+            "container"
+          ],
+          "id": "benchmark_handbag_1f14fb84"
+        },
+        {
+          "id": "place_target_9fdebe76"
+        },
+        {
+          "tags": [
+            "target",
+            "Coca-Cola can"
+          ],
+          "id": "benchmark_beverage_bottle_07174b1f"
+        },
+        {
+          "id": "place_distractor1_547de911"
+        },
+        {
+          "tags": [
+            "distractor",
+            "apple"
+          ],
+          "id": "benchmark_apple_d0695a63"
+        },
+        {
+          "id": "place_distractor2_7f42793d"
+        },
+        {
+          "tags": [
+            "distractor",
+            "green_apple"
+          ],
+          "id": "benchmark_green_apple_05a5fb69"
+        }
+      ],
+      "edges": [
+        {
+          "source": "root_scene_e0ff13e9",
+          "target": "place_table_8853f8bb"
+        },
+        {
+          "source": "root_scene_e0ff13e9",
+          "target": "place_bag_28c0f083"
+        },
+        {
+          "source": "root_scene_e0ff13e9",
+          "target": "place_target_9fdebe76"
+        },
+        {
+          "source": "root_scene_e0ff13e9",
+          "target": "place_distractor1_547de911"
+        },
+        {
+          "source": "root_scene_e0ff13e9",
+          "target": "place_distractor2_7f42793d"
+        },
+        {
+          "source": "place_table_8853f8bb",
+          "target": "benchmark_table_0a8b73e6"
+        },
+        {
+          "source": "place_bag_28c0f083",
+          "target": "benchmark_handbag_1f14fb84"
+        },
+        {
+          "source": "place_target_9fdebe76",
+          "target": "benchmark_beverage_bottle_07174b1f"
+        },
+        {
+          "source": "place_distractor1_547de911",
+          "target": "benchmark_apple_d0695a63"
+        },
+        {
+          "source": "place_distractor2_7f42793d",
+          "target": "benchmark_green_apple_05a5fb69"
+        }
+      ]
+    }
+  }
+}
